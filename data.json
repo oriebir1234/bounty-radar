@@ -1,21 +1,6 @@
 {
   "bounties": [
     {
-      "id": "superteam_the-raenest-global-bounty-writing-video-and-animation",
-      "source": "superteam",
-      "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
-      "sponsor": "Raenest",
-      "reward": 13000,
-      "currency": "USDC",
-      "deadline": "2026-12-13T22:59:59.000Z",
-      "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
-      "status": "OPEN",
-      "firstSeenAt": "2026-11-12T20:01:26.661Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
-      "region": "Global",
-      "category": "Content"
-    },
-    {
       "id": "superteam_multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "source": "superteam",
       "title": "MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share",
@@ -26,7 +11,7 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Dev"
     },
@@ -41,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/write-the-best-x-thread-or-article-about-corium",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T02:13:31.536Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Content"
     },
@@ -56,7 +41,7 @@
       "url": "https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1",
       "status": "OPEN",
       "firstSeenAt": "2026-11-09T22:27:44.121Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Content"
     },
@@ -71,7 +56,7 @@
       "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
       "status": "OPEN",
       "firstSeenAt": "2026-11-11T06:36:51.090Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Content"
     },
@@ -86,7 +71,7 @@
       "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.883Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Content"
     },
@@ -101,7 +86,7 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "Global",
       "category": "Content"
     },
@@ -116,7 +101,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "lastSeenAt": "2026-12-14T14:23:11.363Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -824,7 +809,22 @@
       "category": "Other",
       "firstSeenAt": "2026-09-22T17:05:47.771Z",
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
+    },
+    {
+      "id": "superteam_the-raenest-global-bounty-writing-video-and-animation",
+      "source": "superteam",
+      "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty",
+      "sponsor": "Raenest",
+      "reward": 13000,
+      "currency": "USDC",
+      "deadline": "2026-12-13T22:59:59.000Z",
+      "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
+      "status": "CLOSED",
+      "firstSeenAt": "2026-11-12T20:01:26.661Z",
+      "lastSeenAt": "2026-12-13T21:50:57.731Z",
+      "region": "Global",
+      "category": "Content"
     }
   ],
-  "lastCheckedAt": "2026-12-13T21:50:58.061Z"
+  "lastCheckedAt": "2026-12-14T14:23:11.699Z"
 }
