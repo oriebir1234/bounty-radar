@@ -11,7 +11,7 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.829Z",
       "region": "Global",
       "category": "Dev"
     },
@@ -26,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
       "status": "OPEN",
       "firstSeenAt": "2026-12-16T08:39:56.236Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.829Z",
       "region": "Ukraine",
       "category": "Content"
     },
@@ -41,8 +41,23 @@
       "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
       "status": "OPEN",
       "firstSeenAt": "2026-11-11T06:36:51.090Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.829Z",
       "region": "Global",
+      "category": "Content"
+    },
+    {
+      "id": "superteam_write-a-twitter-thread-on-meteoramy-lp-strategy",
+      "source": "superteam",
+      "title": "Write a Twitter thread on MeteoraMY LP Strategy",
+      "sponsor": "MeteoraMY",
+      "reward": 300,
+      "currency": "USDC",
+      "deadline": "2026-12-27T15:59:59.000Z",
+      "url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
+      "status": "OPEN",
+      "firstSeenAt": "2026-12-17T13:19:55.829Z",
+      "lastSeenAt": "2026-12-17T13:19:55.829Z",
+      "region": "Malaysia",
       "category": "Content"
     },
     {
@@ -56,7 +71,22 @@
       "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.883Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.849Z",
+      "region": "Global",
+      "category": "Content"
+    },
+    {
+      "id": "superteam_tokenpocket-holiday-creator-challenge",
+      "source": "superteam",
+      "title": "TokenPocket Holiday Creator Challenge 🎁",
+      "sponsor": "TokenPocket_TP",
+      "reward": 1000,
+      "currency": "USDC",
+      "deadline": "2027-01-04T15:59:59.000Z",
+      "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "status": "OPEN",
+      "firstSeenAt": "2026-12-17T13:19:55.849Z",
+      "lastSeenAt": "2026-12-17T13:19:55.849Z",
       "region": "Global",
       "category": "Content"
     },
@@ -71,7 +101,7 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.883Z",
       "region": "Global",
       "category": "Content"
     },
@@ -86,7 +116,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-17T06:01:23.216Z",
+      "lastSeenAt": "2026-12-17T13:19:55.883Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -796,5 +826,5 @@
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
     }
   ],
-  "lastCheckedAt": "2026-12-17T06:01:23.614Z"
+  "lastCheckedAt": "2026-12-17T13:19:56.078Z"
 }
