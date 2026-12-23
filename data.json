@@ -11,7 +11,7 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Global",
       "category": "Dev"
     },
@@ -26,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
       "status": "OPEN",
       "firstSeenAt": "2026-11-11T06:36:51.090Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Global",
       "category": "Content"
     },
@@ -41,7 +41,7 @@
       "url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.829Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Malaysia",
       "category": "Content"
     },
@@ -56,7 +56,7 @@
       "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.883Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Global",
       "category": "Content"
     },
@@ -71,7 +71,7 @@
       "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.849Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Global",
       "category": "Content"
     },
@@ -86,7 +86,7 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "Global",
       "category": "Content"
     },
@@ -101,7 +101,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-22T23:14:53.908Z",
+      "lastSeenAt": "2026-12-23T06:10:53.159Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -809,22 +809,7 @@
       "category": "Other",
       "firstSeenAt": "2026-09-22T17:05:47.771Z",
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
-    },
-    {
-      "id": "superteam_a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
-      "source": "superteam",
-      "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana",
-      "sponsor": "Superteam Ukraine",
-      "reward": 800,
-      "currency": "USDG",
-      "deadline": "2026-12-22T21:59:59.999Z",
-      "url": "https://superteam.fun/earn/listing/a-deep-dive-into-how-non-web3-businesses-can-raise-funds-on-solana",
-      "status": "CLOSED",
-      "firstSeenAt": "2026-12-16T08:39:56.236Z",
-      "lastSeenAt": "2026-12-22T14:15:09.121Z",
-      "region": "Ukraine",
-      "category": "Content"
     }
   ],
-  "lastCheckedAt": "2026-12-22T23:14:54.383Z"
+  "lastCheckedAt": "2026-12-23T06:10:53.293Z"
 }
