@@ -11,7 +11,7 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.136Z",
       "region": "Global",
       "category": "Dev"
     },
@@ -26,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
       "status": "OPEN",
       "firstSeenAt": "2026-11-11T06:36:51.090Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.136Z",
       "region": "Global",
       "category": "Content"
     },
@@ -41,7 +41,7 @@
       "url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.829Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.136Z",
       "region": "Malaysia",
       "category": "Content"
     },
@@ -56,8 +56,23 @@
       "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.883Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.136Z",
       "region": "Global",
+      "category": "Content"
+    },
+    {
+      "id": "superteam_ai-in-action-share-your-workflows-strategies-and-setups",
+      "source": "superteam",
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+      "sponsor": "Superteam Ukraine",
+      "reward": 750,
+      "currency": "USDG",
+      "deadline": "2026-12-31T21:59:59.999Z",
+      "url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
+      "status": "OPEN",
+      "firstSeenAt": "2026-12-24T14:04:56.136Z",
+      "lastSeenAt": "2026-12-24T14:04:56.136Z",
+      "region": "Ukraine",
       "category": "Content"
     },
     {
@@ -71,7 +86,7 @@
       "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.849Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.162Z",
       "region": "Global",
       "category": "Content"
     },
@@ -86,7 +101,7 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.162Z",
       "region": "Global",
       "category": "Content"
     },
@@ -101,7 +116,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-24T06:17:35.127Z",
+      "lastSeenAt": "2026-12-24T14:04:56.162Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -811,5 +826,5 @@
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
     }
   ],
-  "lastCheckedAt": "2026-12-24T06:17:35.370Z"
+  "lastCheckedAt": "2026-12-24T14:04:56.448Z"
 }
