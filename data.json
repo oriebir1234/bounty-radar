@@ -11,7 +11,7 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-24T23:01:41.166Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Global",
       "category": "Dev"
     },
@@ -26,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/write-a-twitter-thread-on-meteoramy-lp-strategy",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.829Z",
-      "lastSeenAt": "2026-12-24T23:01:41.166Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Malaysia",
       "category": "Content"
     },
@@ -41,7 +41,7 @@
       "url": "https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.883Z",
-      "lastSeenAt": "2026-12-24T23:01:41.166Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Global",
       "category": "Content"
     },
@@ -56,7 +56,7 @@
       "url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-24T14:04:56.136Z",
-      "lastSeenAt": "2026-12-24T23:01:41.167Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Ukraine",
       "category": "Content"
     },
@@ -71,7 +71,7 @@
       "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.849Z",
-      "lastSeenAt": "2026-12-24T23:01:41.167Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Global",
       "category": "Content"
     },
@@ -86,7 +86,7 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-24T23:01:41.167Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "Global",
       "category": "Content"
     },
@@ -101,7 +101,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-24T23:01:41.167Z",
+      "lastSeenAt": "2026-12-25T06:18:52.491Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -809,22 +809,7 @@
       "category": "Other",
       "firstSeenAt": "2026-09-22T17:05:47.771Z",
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
-    },
-    {
-      "id": "superteam_build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-      "source": "superteam",
-      "title": "Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards",
-      "sponsor": "OOBE Protocol",
-      "reward": 500,
-      "currency": "USDC",
-      "deadline": "2026-12-24T22:59:59.000Z",
-      "url": "https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards",
-      "status": "CLOSED",
-      "firstSeenAt": "2026-11-11T06:36:51.090Z",
-      "lastSeenAt": "2026-12-24T14:04:56.136Z",
-      "region": "Global",
-      "category": "Content"
     }
   ],
-  "lastCheckedAt": "2026-12-24T23:01:41.576Z"
+  "lastCheckedAt": "2026-12-25T06:18:52.750Z"
 }
