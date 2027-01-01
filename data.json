@@ -11,24 +11,9 @@
       "url": "https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1",
       "status": "OPEN",
       "firstSeenAt": "2026-10-21T21:47:27.528Z",
-      "lastSeenAt": "2026-12-31T19:56:39.568Z",
+      "lastSeenAt": "2027-01-01T07:07:14.390Z",
       "region": "Global",
       "category": "Dev"
-    },
-    {
-      "id": "superteam_ai-in-action-share-your-workflows-strategies-and-setups",
-      "source": "superteam",
-      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
-      "sponsor": "Superteam Ukraine",
-      "reward": 750,
-      "currency": "USDG",
-      "deadline": "2026-12-31T21:59:59.999Z",
-      "url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
-      "status": "OPEN",
-      "firstSeenAt": "2026-12-24T14:04:56.136Z",
-      "lastSeenAt": "2026-12-31T19:56:39.568Z",
-      "region": "Ukraine",
-      "category": "Content"
     },
     {
       "id": "superteam_tokenpocket-holiday-creator-challenge",
@@ -41,7 +26,7 @@
       "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
       "status": "OPEN",
       "firstSeenAt": "2026-12-17T13:19:55.849Z",
-      "lastSeenAt": "2026-12-31T19:56:39.568Z",
+      "lastSeenAt": "2027-01-01T07:07:14.390Z",
       "region": "Global",
       "category": "Content"
     },
@@ -56,7 +41,22 @@
       "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
       "status": "OPEN",
       "firstSeenAt": "2026-12-08T18:40:37.318Z",
-      "lastSeenAt": "2026-12-31T19:56:39.568Z",
+      "lastSeenAt": "2027-01-01T07:07:14.390Z",
+      "region": "Global",
+      "category": "Content"
+    },
+    {
+      "id": "superteam_raptorx-research-challenge-2027-ask-better-questions-find-better-alpha",
+      "source": "superteam",
+      "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.",
+      "sponsor": "RaptorX Labs",
+      "reward": 500,
+      "currency": "USDC",
+      "deadline": "2027-01-26T04:59:59.000Z",
+      "url": "https://superteam.fun/earn/listing/raptorx-research-challenge-2027-ask-better-questions-find-better-alpha",
+      "status": "OPEN",
+      "firstSeenAt": "2027-01-01T07:07:14.390Z",
+      "lastSeenAt": "2027-01-01T07:07:14.390Z",
       "region": "Global",
       "category": "Content"
     },
@@ -71,7 +71,7 @@
       "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
       "status": "OPEN",
       "firstSeenAt": "2026-12-10T22:58:29.913Z",
-      "lastSeenAt": "2026-12-31T19:56:39.568Z",
+      "lastSeenAt": "2027-01-01T07:07:14.422Z",
       "region": "United Kingdom",
       "category": "Content"
     },
@@ -779,7 +779,22 @@
       "category": "Other",
       "firstSeenAt": "2026-09-22T17:05:47.771Z",
       "lastSeenAt": "2026-12-11T15:17:54.450Z"
+    },
+    {
+      "id": "superteam_ai-in-action-share-your-workflows-strategies-and-setups",
+      "source": "superteam",
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+      "sponsor": "Superteam Ukraine",
+      "reward": 750,
+      "currency": "USDG",
+      "deadline": "2026-12-31T21:59:59.999Z",
+      "url": "https://superteam.fun/earn/listing/ai-in-action-share-your-workflows-strategies-and-setups",
+      "status": "CLOSED",
+      "firstSeenAt": "2026-12-24T14:04:56.136Z",
+      "lastSeenAt": "2026-12-31T19:56:39.568Z",
+      "region": "Ukraine",
+      "category": "Content"
     }
   ],
-  "lastCheckedAt": "2026-12-31T19:56:40.091Z"
+  "lastCheckedAt": "2027-01-01T07:07:14.767Z"
 }
